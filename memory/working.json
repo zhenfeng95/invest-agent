@@ -262,7 +262,7 @@
     "us_equity": "美：12/03 SPX7405.98(+0.06%)/IXIC24773.02(+0.34%)/Dow-0.20%/QQQ+0.89%/RUT-0.09%/VIX18.46；早盘避险后半导体修复，XLK+1.84%/XLC-1.75%，内部强分化。",
     "crypto": "12/03 BTC约$53,097（-9.81%）；量子/加密安全担忧放大尾部风险定价。",
     "macro": "12/03 10Y5.08%/2Y4.86%/30Y5.42%；初请181K低于预期；DXY105.04；WTI$84.36(-3.02%)；12月25bp加息衍生概率约94.5%。",
-    "notes": "us-close-2026-12-03；待 merge+飞书（远端推送/WEBHOOK 需复核）"
+    "notes": "us-close-2026-12-03；日报本地已提交，但 2026-12-04 SSH 连接 github.com:22 被策略阻止，未能确认/推送远端 main；未配置 FEISHU_WEBHOOK_URL，故未发通知。"
   },
   "open_questions": [
     "Cursor Automations「Invest US Close Daily」须重贴最新 prompt（禁持仓模块；飞书推日报整文）+ FEISHU_WEBHOOK_URL",
